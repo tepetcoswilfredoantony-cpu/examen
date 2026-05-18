@@ -1,8 +1,10 @@
 body{
     background-color: white;
+    
 }
+
 h1{
-    text-align: center;
-    color: #333;
-    margin-top: 20px;
+   
+    justify-content: center;
+    align-items: center;
 }
