@@ -1,18 +1,17 @@
-body{
+body {
     background-color: white;
-    
 }
+
 nav {
     background-color: blue;
     padding: 16px 0;
-     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
     position: sticky;
     top: 0;
     z-index: 100;
 }
 
 nav ul {
-   
     display: flex;
     justify-content: center;
     align-items: center;
@@ -31,9 +30,9 @@ nav a {
     text-decoration: none;
     font-size: 16px;
     font-weight: 500;
-    transition: color 0.3s ease, border-bottom 0.3s ease;
     padding: 8px 0;
     border-bottom: 2px solid transparent;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
 }
 
 nav a:hover {
@@ -43,34 +42,34 @@ nav a:hover {
 
 h1 {
     text-align: center;
-    margin-top: 32px;
-    margin-bottom: 32px;
+    margin: 32px 0;
     font-size: 2.5rem;
     color: #2c3e50;
 }
 
-
-h1{
-   
-    justify-content: center;
-    align-items: center;
-    
-}
-.contenedor{
-    background-color: aqua;
-}
-
-.servicio1{
+.grid {
     display: flex;
-    flex-wrap: row;
-    align-items: center;
-    align-content: space-between;
+    flex-wrap: wrap;
     justify-content: center;
-    height: 500x;
-    margin:  0 auto;
-    background-color: blue;
+    gap: 25px;
+    padding: 40px;
 }
 
-h2{
-    align-items: center;
+.card {
+    width: 300px;
+    min-height: 200px;
+    background-color: #3498db;
+    color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
 }
